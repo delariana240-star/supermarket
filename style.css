@@ -1,0 +1,279 @@
+/* 🌸 Font dan dasar halaman */
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #ffd6e7 0%, #ffb6d5 100%);
+  color: #3f3f46;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+background: linear-gradient(90deg, #f9a8d4, #f472b6) !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);
+  padding: 1rem 0;
+  text-align: center;
+}
+
+
+header h1 {
+  color: #fff0f6;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s ease;
+}
+
+header h1:hover {
+  transform: scale(1.05);
+}
+
+/* 🛒 Tombol keranjang */
+#cart-btn {
+  transition: transform 0.2s ease, background 0.2s ease;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+#cart-btn:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  transform: scale(1.1);
+}
+
+/* 🛍️ Kartu Produk */
+.product-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 26px -8px rgba(236, 72, 153, 0.35);
+}
+
+/* 🖼️ Gambar produk */
+.product-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 1px solid #fbcfe8;
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover img {
+  opacity: 0.9;
+}
+
+/* 🧾 Info produk */
+.product-info {
+  padding: 1rem;
+  text-align: center;
+}
+
+.product-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #be185d;
+}
+
+.product-price {
+  color: #ec4899;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+/* 💕 Tombol tambah ke keranjang */
+.add-to-cart-btn {
+  background: linear-gradient(90deg, #f472b6, #ec4899);
+  color: #ffffff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.5rem;
+  margin-top: 10px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: linear-gradient(90deg, #db2777, #be185d);
+  transform: scale(1.05);
+}
+
+/* 💬 Filter & Search Box */
+#categoryFilter,
+#searchInput {
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  border: 1px solid #fbcfe8;
+  color: #4a044e;
+  background-color: #fff0f6;
+}
+
+#categoryFilter:focus,
+#searchInput:focus {
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.3);
+  border-color: #ec4899;
+}
+
+/* ✨ Modal Produk */
+#productModal {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  backdrop-filter: blur(3px);
+}
+
+#productModal .bg-white {
+  border-radius: 1rem;
+  animation: modal-fade 0.3s ease forwards;
+  color: #4a044e;
+  background: #fff;
+}
+
+@keyframes modal-fade {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+#modal-title {
+  color: #be185d;
+}
+
+#modal-description {
+  color: #7e3a65;
+}
+
+#modal-price {
+  color: #ec4899;
+  font-weight: bold;
+}
+
+#modal-add-to-cart {
+  background: linear-gradient(90deg, #f472b6, #ec4899);
+  color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#modal-add-to-cart:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(236, 72, 153, 0.3);
+}
+
+/* 🧺 Modal Keranjang */
+#cartModal .bg-white {
+  border-radius: 1rem;
+  animation: cart-in 0.4s ease forwards;
+  color: #4a044e;
+}
+
+@keyframes cart-in {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+#cart-items p {
+  color: #7e3a65;
+}
+
+/* 💰 Tombol checkout */
+#checkoutBtn {
+  background: linear-gradient(90deg, #ec4899, #db2777);
+  color: #ffffff;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+#checkoutBtn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 18px rgba(236, 72, 153, 0.4);
+}
+
+/* 🌟 Tombol Floating Checkout */
+#checkout-floating {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: linear-gradient(90deg, #f472b6, #ec4899);
+  color: #ffffff;
+  border-radius: 9999px;
+}
+
+#checkout-floating:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 16px rgba(236, 72, 153, 0.4);
+}
+
+/* 🔔 Toast Notification */
+.toast-notification {
+  background: linear-gradient(90deg, #f472b6, #ec4899);
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 12px rgba(236, 72, 153, 0.3);
+  animation: toast-in 0.5s ease-out forwards;
+}
+
+@keyframes toast-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.toast-notification.success {
+  background: linear-gradient(90deg, #f9a8d4, #ec4899);
+}
+
+.toast-notification.error {
+  background: linear-gradient(90deg, #f43f5e, #be123c);
+}
+
+/* 💞 Footer */
+footer {
+  margin-top: auto;
+  background: linear-gradient(90deg, #f9a8d4, #f472b6) !important;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-weight: 500;
+  box-shadow: 0 -4px 12px rgba(236, 72, 153, 0.25);
+}
+
+footer a {
+  color: #fff0f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Responsif */
+@media (max-width: 640px) {
+  .product-info {
+    padding: 0.8rem;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+  footer {
+    font-size: 0.9rem;
+  }
+}
